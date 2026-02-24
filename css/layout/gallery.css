@@ -21,3 +21,25 @@
 .grid-gallery__images img:hover {
     opacity: 0.9;
 }
+
+
+@media screen and (min-width: 768px) {
+    .main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .grid-gallery {
+        max-width: var(--container-width-desktop);
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .grid-gallery {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
