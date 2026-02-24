@@ -1,0 +1,29 @@
+:root {
+    /* Colors */
+    --color-primary: #778DA9;
+    --color-dark: #0D1B2A;
+    --color-light: #E0E1DD;
+
+    /* Font size */
+    --fz-sm: 0.75rem;
+    --fz-md: 1rem;
+    --fz-lg: 1.5rem;
+
+    /* Spacing */
+    --spacing-sm: 0.75rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.25rem;
+
+    /* Borders */
+    --radius-sm: 0.75rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.25rem;
+
+    /* Containers */
+    --container-width: 680px;
+    --container-width-desktop: 1200px;
+
+    /* Transitions */
+    --transition-fast: 0.3s ease;
+    --transition-normal: 0.5s ease;
+}
