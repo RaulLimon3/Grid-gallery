@@ -22,3 +22,8 @@ img {
     padding: var(--spacing-lg);
     text-align: center;
 }
+
+.main__title {
+    color: var(--color-light);
+    font-weight: bold;
+}
